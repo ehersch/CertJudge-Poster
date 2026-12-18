@@ -1,5 +1,5 @@
 # CertJudge-Poster
-CertJudge Poster
+<img width="718" height="167" alt="Screenshot 2026-12-18 at 12 53 53 AM" src="https://github.com/user-attachments/assets/e4873ef6-c11c-4825-aa70-f58be80c1311" />
 
 ## Abstract
 
